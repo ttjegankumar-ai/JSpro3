@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minutes to hour</title>
+    <style>
+        
+        body{
+            background-color: burlywood;
+        }
+        #container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            text-align: center;
+            background-color: rgb(201, 171, 65);
+        }
+
+        #input-box input {
+            width: 90%;
+            padding: 10px;
+        }
+
+        button {
+            padding: 15px;
+            margin: 20px;
+            background-color: rgb(23, 236, 243);
+            border: none;
+            font-weight: bold;
+        }
+
+        #result {
+            margin: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="container">
+
+    <h2 id="heading">Minutes to Hours</h2>
+
+    <div id="input-box">
+        <input type="text" id="display" placeholder="Enter minutes">
+    </div>
+
+    <div class="button">
+        <button onclick="buttonclick()">Convert into Hours</button>
+    </div>
+
+    <div id="result">output here</div>
+
+</div>
+
+<script>
+
+function buttonclick(){
+
+    let displays = Number(document.getElementById("display").value);
+
+    let hour = displays / 60;
+
+    document.getElementById("result").innerHTML =
+        hour.toFixed(2) + " Hours";
+}
+
+</script>
+
+</body>
+</html>
